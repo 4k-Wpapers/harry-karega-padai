@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html body {
+    background-color: rgb(0, 0, 0);
+}
+
+.topbar {
+    height: 66px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+
+}
+
+header {
+    position: sticky;
+    top: 0;
+}
+
+.top {
+    border-radius: 0px 0px 10px 10px;
+    width: 95%;
+    margin: 0 51px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.405);
+    backdrop-filter: blur(16px);
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    z-index: 1000;
+}
+
+.logo {
+    margin: 0 30px 0px 14px;
+}
+
+.logo img {
+    width: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    cursor: pointer;
+}
+
+.left-nav,
+.text-item {
+    gap: 14px;
+    flex-wrap: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.t-item {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    padding: 11px 14px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.hover:hover {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    border: none;
+    fill: black;
+}
+
+.sep-bar {
+    display: flex;
+    align-items: center;
+    background-color: hsla(0, 0%, 100%, .4);
+    width: 2px;
+    height: 22px;
+
+}
+
+.subs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 11px 14px;
+    cursor: pointer;
+    margin-left: 19px;
+}
+
+.subs-svg,
+.search-icon,
+.menu {
+    width: 19px;
+    height: 19px;
+}
+
+.right-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search,
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 11px 14px;
+    border-radius: 60px;
+    cursor: pointer;
+}
+
+.search:hover {
+    background-color: white;
+    color: black;
+    padding: 11px;
+}
+
+.language {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 11px 14px;
+    cursor: pointer;
+
+}
+
+.language .down-arrow {
+    transition: transform 0.5s ease;
+}
+
+.language:hover .down-arrow {
+    transform: rotate(180deg);
+}
+
+.menu:hover {
+    background-color: white;
+    color: black;
+    padding: 11px;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    height: 33px;
+    width: 33px;
+    cursor: pointer;
+    border: 5px solid transparent;
+    border-radius: 60px;
+}
+
+.profile-img:hover {
+    border: 5px solid white;
+    border-radius: 60px;
+}
+
+.join-prime {
+    background-color: #2578cb;
+    color: white;
+    padding: 11px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 14px;
+}
+
+.join-prime:hover {
+    box-shadow: rgba(26, 152, 255, 8.475) -1px 0px 0px;
+    background-color: rgba(26, 152, 255, 0.98)
+}
+
+section {
+    width: 100%;
+    min-height: 675px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.section1 {
+    background-image: linear-gradient(to right, black 50%, transparent 58%),
+        url("https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg");
+
+}
+
+.section2 {
+    background-image: linear-gradient(to right, black 50%, transparent 58%),
+        url("https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right.jpg");
+}
+
+.sec-container {
+    padding: 72px;
+    display: flex;
+}
+
+.box {
+    width: 760px;
+    height: 300px;
+}
+
+.box-heading h1 {
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 56px;
+    color: white;
+    margin-bottom: 32px;
+}
+
+.subtitel {
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    color: white;
+
+}
+
+.hero-button {
+    align-items: center;
+    display: flex;
+    background: #ffffff;
+    color: #000000;
+    text-align: center;
+    justify-content: center;
+    padding: 19.5px 0px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 23px;
+    font-weight: 500;
+    margin-top: 42px;
+}
+
+.hero-button:hover {
+    transform: scale(1.05);
+    transition-duration: .2s;
+    transition-timing-function: cubic-bezier(.32, 0, .67, 0);
+    background: #f1f1f1;
+    color: #4d4d4d;
+}
+
+.hero-button1 {
+    width: 228.516px;
+}
+
+.hero-button2 {
+    width: 128.809px;
+}
+
+.grid-box {
+    width: 760px;
+    height: 530px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: min-content;
+    gap: 9px;
+}
+
+.grid-image img {
+    cursor: pointer;
+    display: block;
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+footer {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8197a4;
+    background-color: #222222;
+    padding: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+
+}
+
+footer img {
+    margin: 0 auto;
+    max-height: 32px;
+}
+
+footer .myinfo {
+    padding: 5px;
+}
+
+/* Footer Greetings Animation */
+.footer-greetings {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: clamp(14px, 2.5vw, 22px); /* responsive size */
+  color: #e4bb68;
+  margin-top: 20px;
+  text-align: center;
+  line-height: 1.6;
+  overflow: hidden;
+}
+
+.footer-greetings h1 {
+  font-weight: 700;
+  display: inline-block;
+  white-space: nowrap;
+  text-shadow: 0 0 8px rgba(152,195,121,0.5);
+  animation: glow 2s infinite alternate;
+}
+
+.footer-greetings .string {
+  display: inline-block;
+  position: relative;
+  width: 10ch; /* space for longest word */
+  text-align: left;
+}
+
+.footer-greetings .greeting {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  animation: fade-cycle 16s infinite;
+}
+
+/* Sequence (2s each word) */
+.footer-greetings .greeting:nth-child(1) { animation-delay: 0s; }
+.footer-greetings .greeting:nth-child(2) { animation-delay: 2s; }
+.footer-greetings .greeting:nth-child(3) { animation-delay: 4s; }
+.footer-greetings .greeting:nth-child(4) { animation-delay: 6s; }
+.footer-greetings .greeting:nth-child(5) { animation-delay: 8s; }
+.footer-greetings .greeting:nth-child(6) { animation-delay: 10s; }
+.footer-greetings .greeting:nth-child(7) { animation-delay: 12s; }
+.footer-greetings .greeting:nth-child(8) { animation-delay: 14s; }
+
+/* Colors for each word */
+.footer-greetings .en { color: #fa8231; }  /* English */
+.footer-greetings .es { color: #ffffff; }  /* Spanish */
+.footer-greetings .de { color: #c678dd; }  /* German */
+.footer-greetings .it { color: #61afef; }  /* Italian */
+.footer-greetings .fr { color: #e4bb68; }  /* French */
+.footer-greetings .hi { color: #ffcc00; }  /* Hindi */
+.footer-greetings .jp { color: #98c379; }  /* Japanese */
+.footer-greetings .cn { color: #d19a66; }  /* Chinese */
+
+/* Fade cycle effect */
+@keyframes fade-cycle {
+  0%, 20%   { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+
+/* Glow animation for code effect */
+@keyframes glow {
+  from { text-shadow: 0 0 5px rgba(152,195,121,0.4); }
+  to   { text-shadow: 0 0 20px rgba(152,195,121,0.9); }
+}

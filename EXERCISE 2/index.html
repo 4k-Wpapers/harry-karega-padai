@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2 | adding CSS to html code</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&display=swap');
+
+        body {
+            background-color: rgb(0, 0, 0);
+        }
+
+        div:nth-of-type(1) {
+            font-family: "Baloo Bhai 2", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+            text-align: center;
+            font-size: larger;
+            text-transform: uppercase;
+            line-height: 40px;
+        }
+
+        div:nth-of-type(1) p:nth-of-type(1) {
+            background-color: yellow;
+            color: red;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        div:nth-of-type(1) p:nth-of-type(2) {
+            background-color: blue;
+            color: rgb(255, 255, 255);
+            margin: 0px;
+            padding: 0px;
+        }
+
+        div:nth-of-type(1) p:nth-of-type(3) {
+            background-color: blue;
+            color: #FFFFFF;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        div:nth-of-type(2) {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-transform: lowercase;
+            text-shadow: 2px 3px 4px rgb(0, 255, 195);
+            text-align: inherit;
+            font-weight: 400;
+
+
+        }
+
+        div:nth-of-type(2) p:nth-of-type(1) {
+            color: white;
+            background-color: rgba(13, 4, 176, 0.933);
+            font-size: xx-large;
+
+        }
+
+        div:nth-of-type(2) p:nth-of-type(2) {
+            color: white;
+            background-color: rgba(13, 4, 176, 0.933);
+            font-size: x-large;
+
+        }
+
+        div:nth-of-type(2) p:nth-of-type(3) {
+            color: white;
+            background-color: rgba(13, 4, 176, 0.933);
+            font-size: larger;
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Write html and css code to style a paragraph inside a div which contains 5 other paragraphs. The first paragraph must have background color yellow and text color red. The other paragraphs must have background color blue and text color white. The HMTL is written below for your reference. Do not change this html -->
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita explicabo consectetur dicta fuga ea at
+            vitae suscipit, repellendus illum deleniti laboriosam ipsa distinctio.</p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
+    </div>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita explicabo consectetur dicta fuga ea at
+            vitae suscipit, repellendus illum deleniti laboriosam ipsa distinctio.</p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
+    </div>
+</body>
+
+</html>

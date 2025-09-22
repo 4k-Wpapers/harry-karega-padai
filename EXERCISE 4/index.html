@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4 | Navigation bar styling and color change using roots.</title>
+    <style>
+        :root {
+            --body-background:rgb(247, 194, 212);
+            --nav-background: rgb(53, 165, 251);
+            --text-color-heading: rgb(0, 0, 0);
+            --heading-background: rgb(255, 255, 255);
+            --text-color-navigation: white;
+            --navigation-background: rgb(0, 0, 0);
+        }
+            @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+            * {
+                margin: 0px;
+                box-sizing: border-box;
+            }
+
+            ul {
+                list-style: none inside;
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+                padding: 31px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 600;
+                font-style: normal;
+                color: var(--text-color-navigation);
+                background-color: var(--navigation-background);
+            }
+
+            .container {
+                position: fixed;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                background-color: var(--nav-background);
+                width: 100vw;
+                height: 80px;
+                padding: 0px 12px;
+            }
+
+            nav h2 {
+                font-family: "Baloo Bhaijaan 2", sans-serif;
+                font-weight: 800;
+                font-style: normal;
+                font-size: 45px;
+                padding: 8px;
+                color: var(--text-color-heading);
+                background-color: var(--heading-background);
+
+            }
+            body{
+                background-color: var(--body-background);
+            }
+    </style>
+</head>
+
+<body>
+    <nav class="container">
+        <h2>Exercise 4</h2>
+        <ul>
+            <li>Home</li>
+            <li>Products</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+</body>
+
+</html>
